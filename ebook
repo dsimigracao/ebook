@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visto Americano B1/B2 Aprovado — Guia Prático (DS-160 + Entrevista)</title>
+  <meta name="description" content="Guia prático para evitar erros no DS-160 e chegar na entrevista com um caso consistente — mesmo na primeira vez." />
+  <meta name="theme-color" content="#0A1931" />
+
+  <!-- SEO / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Visto Americano B1/B2 Aprovado — Guia Prático" />
+  <meta property="og:description" content="Evite erros no DS-160 e chegue na entrevista com um caso consistente." />
+  <!-- (Opcional) Troque pelo seu domínio depois -->
+  <meta property="og:url" content="SITE_URL" />
+  <!-- (Opcional) Use a capa do produto como imagem -->
+  <meta property="og:image" content="https://hotmart.s3.amazonaws.com/product_pictures/bf79a25d-29b0-43be-b1a9-28220964df46/IMG_7087.jpg" />
+
+  <style>
+    :root{
+      --navy-900:#0A1931;
+      --navy-800:#102A4D;
+      --navy-700:#1B3A66;
+      --gold:#C9A44B;
+      --gold-dark:#B28E3E;
+      --cream:#F7F5EF;
+      --text-dark:#0B1220;
+      --text-light:#F7F5EF;
+      --muted:#B8C3D6;
+      --line:#E6E8EF;
+      --radius:16px;
+      --shadow: 0 10px 30px rgba(0,0,0,.18);
+      --max: 1120px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;color:var(--text-dark);background:var(--cream)}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      border-radius:14px;padding:14px 18px;font-weight:800;letter-spacing:.3px;
+      border:1px solid transparent;gap:10px;cursor:pointer;transition:.15s;
+      user-select:none;
+    }
+    .btn-primary{background:var(--gold);color:var(--navy-900)}
+    .btn-primary:hover{background:var(--gold-dark)}
+    .btn-outline{background:transparent;border-color:var(--gold);color:var(--gold)}
+    .btn-outline:hover{background:rgba(201,164,75,.08)}
+    .pill{
+      display:inline-flex;gap:8px;align-items:center;
+      padding:8px 12px;border-radius:999px;
+      background:rgba(255,255,255,.10);color:var(--text-light);
+      border:1px solid rgba(255,255,255,.16);font-size:13px;
+    }
+
+    /* Header */
+    header{
+      background:linear-gradient(180deg, var(--navy-900), #061022);
+      color:var(--text-light);
+      padding:22px 0 10px;
+      position:sticky;top:0;z-index:50;
+      border-bottom:1px solid rgba(255,255,255,.08);
+      backdrop-filter:saturate(140%) blur(10px);
+    }
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.6px}
+    .dot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(201,164,75,.18)}
+    .navlinks{display:flex;gap:16px;opacity:.92;font-weight:600}
+    .navlinks a{font-size:14px}
+    .navlinks a:hover{opacity:.85}
+
+    /* Hero */
+    .hero{
+      background:linear-gradient(180deg, #061022 0%, var(--navy-900) 65%, var(--cream) 65%);
+      padding:36px 0 0;
+    }
+    .hero-grid{
+      display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:start;
+      padding-bottom:26px;
+    }
+    .h1{font-size:44px;line-height:1.05;margin:14px 0 10px;font-weight:950}
+    .sub{font-size:18px;line-height:1.45;margin:0 0 16px;color:rgba(247,245,239,.88)}
+    .bullets{margin:16px 0 22px;padding:0;list-style:none;display:grid;gap:10px}
+    .bullets li{
+      display:flex;gap:10px;align-items:flex-start;
+      color:rgba(247,245,239,.92)
+    }
+    .check{
+      width:22px;height:22px;border-radius:8px;flex:0 0 22px;
+      background:rgba(201,164,75,.16);border:1px solid rgba(201,164,75,.38);
+      display:grid;place-items:center;color:var(--gold);font-weight:900;
+      margin-top:1px;
+    }
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .micro{margin-top:10px;color:rgba(247,245,239,.72);font-size:13px}
+
+    .card{
+      background:rgba(16,42,77,.80);
+      border:1px solid rgba(255,255,255,.10);
+      border-radius:var(--radius);
+      padding:18px;
+      box-shadow:var(--shadow);
+      color:var(--text-light);
+    }
+    .mock{
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.12);
+      background:
+        radial-gradient(700px 280px at 20% 0%, rgba(201,164,75,.20), transparent 60%),
+        radial-gradient(900px 320px at 80% 10%, rgba(27,58,102,.55), transparent 55%),
+        rgba(10,25,49,.55);
+      overflow:hidden;
+    }
+    .mock .inner{padding:18px}
+    .price{font-size:34px;font-weight:950;margin:10px 0 4px}
+    .small{font-size:13px;color:rgba(247,245,239,.74);line-height:1.35}
+    .badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+    /* Sections */
+    section{padding:56px 0}
+    .sec-title{font-size:30px;line-height:1.15;margin:0 0 10px;font-weight:950}
+    .sec-desc{margin:0 0 18px;color:#233047;max-width:850px;line-height:1.55}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .box{
+      background:#fff;border:1px solid var(--line);
+      border-radius:var(--radius);padding:18px;
+    }
+    .box h3{margin:0 0 8px;font-size:16px;font-weight:900}
+    .box p{margin:0;color:#3a4a66;line-height:1.5}
+    .muted{color:#3a4a66}
+    .divider{height:1px;background:var(--line);margin:18px 0}
+
+    /* FAQ */
+    details{
+      background:#fff;border:1px solid var(--line);
+      border-radius:14px;padding:14px 16px;
+    }
+    details + details{margin-top:10px}
+    summary{cursor:pointer;font-weight:900}
+    details p{margin:10px 0 0;color:#3a4a66;line-height:1.55}
+
+    /* Offer block */
+    .offer{
+      background:linear-gradient(180deg, #ffffff, #fbfbf9);
+      border:1px solid var(--line);
+      border-radius:24px;
+      padding:22px;
+      display:grid;grid-template-columns:1.2fr .8fr;gap:16px;align-items:center;
+    }
+
+    /* Footer */
+    footer{
+      background:var(--navy-900);color:rgba(247,245,239,.88);
+      padding:26px 0;border-top:1px solid rgba(255,255,255,.08);
+    }
+    footer a{color:var(--gold)}
+    .fine{font-size:12px;line-height:1.45;color:rgba(247,245,239,.70)}
+
+    /* Sticky CTA (mobile) */
+    .sticky{
+      position:fixed;left:0;right:0;bottom:0;
+      background:rgba(6,16,34,.92);
+      border-top:1px solid rgba(255,255,255,.10);
+      padding:10px 14px;z-index:80;
+      display:none;
+      backdrop-filter:saturate(140%) blur(10px);
+    }
+    .sticky .row{display:flex;gap:10px;align-items:center;justify-content:space-between}
+    .sticky .txt{color:rgba(247,245,239,.90);font-size:13px}
+    .sticky .txt b{color:#fff}
+
+    /* Responsive */
+    @media (max-width: 920px){
+      .hero-grid{grid-template-columns:1fr;gap:16px}
+      .h1{font-size:36px}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      .offer{grid-template-columns:1fr}
+      .navlinks{display:none}
+      .sticky{display:block}
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap topbar">
+      <div class="brand"><span class="dot"></span> DS VISA</div>
+      <nav class="navlinks">
+        <a href="#conteudo">Conteúdo</a>
+        <a href="#paraquem">Para quem é</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-primary" href="#oferta">COMPRAR</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="pill">Acesso imediato • Garantia 7 dias</span>
+          <h1 class="h1">Visto Americano B1/B2 Aprovado</h1>
+          <p class="sub">Guia prático para evitar erros no DS-160 e chegar na entrevista com um caso consistente — mesmo na sua primeira vez.</p>
+
+          <ul class="bullets">
+            <li><span class="check">✓</span> Checklist de consistência para DS-160 (sem contradições)</li>
+            <li><span class="check">✓</span> O que o cônsul precisa “enxergar” para reduzir risco de 214(b)</li>
+            <li><span class="check">✓</span> Dossiê enxuto: o que realmente importa levar</li>
+            <li><span class="check">✓</span> Entrevista: respostas curtas, claras e consistentes</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://pay.hotmart.com/M104445165P">COMPRAR AGORA</a>
+            <a class="btn btn-outline" href="#conteudo">Ver o que vem dentro</a>
+          </div>
+
+          <div class="micro">Pagamento seguro • Compra online • Acesso pelo e-mail/Hotmart</div>
+        </div>
+
+        <div class="card mock">
+          <div class="inner">
+            <div class="small">Oferta</div>
+            <div class="price">R$ 29,99</div>
+            <div class="small">Garantia de 7 dias. Se não for para você, reembolso integral dentro do prazo.</div>
+
+            <div class="badge-row">
+              <span class="pill">PDF + Checklists</span>
+              <span class="pill">Mobile + Desktop</span>
+              <span class="pill">Objetivo e direto</span>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="small">
+              * Material educativo. A decisão final do visto é do oficial consular e depende do seu caso e das informações apresentadas.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="conteudo">
+      <div class="wrap">
+        <h2 class="sec-title">O que você vai dominar com este guia</h2>
+        <p class="sec-desc">Conteúdo organizado para ser executável: você lê e já aplica no seu caso, com foco em consistência e clareza.</p>
+
+        <div class="grid3">
+          <div class="box">
+            <h3>DS-160 sem contradições</h3>
+            <p>Checklist para alinhar respostas, histórico e objetivo da viagem com coerência.</p>
+          </div>
+          <div class="box">
+            <h3>Entrevista em poucos minutos</h3>
+            <p>Estrutura de respostas curtas que evitam ruído e reforçam seu vínculo real com o Brasil.</p>
+          </div>
+          <div class="box">
+            <h3>Dossiê enxuto</h3>
+            <p>O que realmente importa levar — sem exageros que confundem ou atrapalham.</p>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="grid2">
+          <div class="box">
+            <h3>Para primeira vez</h3>
+            <p>Ideal para quem está montando o caso do zero e quer evitar erros comuns.</p>
+          </div>
+          <div class="box">
+            <h3>Ajustes por perfil</h3>
+            <p>CLT, autônomo, estudante ou patrocinado: como manter o caso consistente.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="paraquem">
+      <div class="wrap">
+        <h2 class="sec-title">Para quem é (e para quem não é)</h2>
+
+        <div class="grid2">
+          <div class="box">
+            <h3>É para você se…</h3>
+            <p class="muted">• Vai solicitar B1/B2 pela primeira vez<br>• Quer reduzir risco de contradições no DS-160<br>• Quer entender o que levar e como responder<br>• Prefere um método objetivo e prático</p>
+          </div>
+          <div class="box">
+            <h3>Não é para você se…</h3>
+            <p class="muted">• Procura “garantia de aprovação”<br>• Pretende usar informações falsas/inconsistentes<br>• Quer “atalhos” ou “truques” antiéticos</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="oferta">
+      <div class="wrap">
+        <h2 class="sec-title">Oferta</h2>
+        <p class="sec-desc">Acesso imediato ao eBook + checklists. Compra segura e garantia de 7 dias.</p>
+
+        <div class="offer">
+          <div>
+            <div class="pill" style="background:rgba(10,25,49,.06);border-color:rgba(10,25,49,.10);color:var(--navy-900)">Garantia 7 dias</div>
+            <h3 style="margin:12px 0 6px;font-size:22px;font-weight:950">Visto Americano B1/B2 Aprovado</h3>
+            <p class="muted" style="margin:0 0 10px;line-height:1.55">
+              Guia prático para DS-160 + entrevista + documentos, com foco em consistência e clareza.
+            </p>
+            <div class="divider"></div>
+            <p class="fine">
+              Observação: este material é educativo e não garante aprovação. A decisão final é do oficial consular.
+            </p>
+          </div>
+
+          <div class="box" style="border-radius:20px">
+            <div style="font-size:14px;color:#3a4a66;font-weight:800">Hoje por</div>
+            <div style="font-size:40px;font-weight:950;margin:6px 0 8px;color:var(--navy-900)">R$ 29,99</div>
+            <a class="btn btn-primary" style="width:100%" href="https://pay.hotmart.com/M104445165P">COMPRAR AGORA</a>
+            <div class="small" style="color:#3a4a66;margin-top:10px">
+              Acesso imediato • Garantia 7 dias • Pagamento seguro
+            </div>
+
+            <div class="divider"></div>
+
+            <a class="btn btn-outline" style="width:100%" href="https://wa.me/5511930510507">Quero ajuda personalizada</a>
+            <div class="small" style="color:#3a4a66;margin-top:8px">
+              Revisão do seu caso (DS-160 + documentos + simulação de entrevista).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <h2 class="sec-title">FAQ</h2>
+
+        <details>
+          <summary>Para quem é este eBook?</summary>
+          <p>Para quem vai solicitar o visto B1/B2 (primeira vez ou renovação) e quer alinhar DS-160, documentos e entrevista sem contradições.</p>
+        </details>
+
+        <details>
+          <summary>Isso garante aprovação?</summary>
+          <p>Não. O material é educativo e a decisão final é do consulado, com base no seu caso e nas informações apresentadas.</p>
+        </details>
+
+        <details>
+          <summary>O que eu recebo na compra?</summary>
+          <p>Um eBook digital (PDF) + checklists práticos. O acesso é liberado após a confirmação do pagamento.</p>
+        </details>
+
+        <details>
+          <summary>Como eu acesso o material?</summary>
+          <p>Você recebe instruções por e-mail e pode acessar também pela plataforma de compra (Hotmart), em “Minhas compras”.</p>
+        </details>
+
+        <details>
+          <summary>Funciona para primeira solicitação?</summary>
+          <p>Sim — o guia foi pensado para quem está montando o caso do zero e quer evitar erros comuns.</p>
+        </details>
+
+        <details>
+          <summary>Posso pedir reembolso?</summary>
+          <p>Sim, há garantia de 7 dias para solicitar reembolso dentro do prazo.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div style="display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap">
+        <div><b>DS VISA</b></div>
+        <div class="fine">© Todos os direitos reservados.</div>
+      </div>
+      <div class="divider" style="background:rgba(255,255,255,.10)"></div>
+      <div class="fine">
+        Aviso: este material é educativo e não garante aprovação. A decisão final é do oficial consular, com base em elegibilidade e informações apresentadas.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA (mobile) -->
+  <div class="sticky" id="sticky">
+    <div class="row">
+      <div class="txt"><b>R$ 29,99</b> • Acesso imediato</div>
+      <a class="btn btn-primary" href="https://pay.hotmart.com/M104445165P" style="padding:10px 14px;border-radius:12px">Comprar</a>
+    </div>
+  </div>
+
+  <script>
+    // Smooth scroll for internal anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href');
+        const el = document.querySelector(id);
+        if(!el) return;
+        e.preventDefault();
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+
+    // Show sticky CTA after some scroll
+    const sticky = document.getElementById('sticky');
+    const onScroll = () => {
+      const y = window.scrollY || document.documentElement.scrollTop;
+      sticky.style.opacity = (y > 520) ? '1' : '0';
+      sticky.style.pointerEvents = (y > 520) ? 'auto' : 'none';
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+</body>
+</html>
